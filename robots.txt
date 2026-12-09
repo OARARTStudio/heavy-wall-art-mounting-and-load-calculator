@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/sitemap.xml

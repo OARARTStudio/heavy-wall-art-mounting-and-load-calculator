@@ -1,0 +1,1206 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heavy Wall Art Mounting, Stud Alignment &amp; Anchor Load Calculator — OARART Studio</title>
+  <meta name="description" content="Free offline-ready calculator for oversized wall art hanging weight, export plywood crate gross weight, 4x safety-factor toggle-bolt ratings, stud alignment, and doorway/elevator clearance.">
+  <link rel="canonical" href="https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OARART Studio Open Engineering Tools">
+  <meta property="og:title" content="Heavy Wall Art Mounting, Stud Alignment &amp; Anchor Load Calculator">
+  <meta property="og:description" content="Distinguish uncrated hanging weight from export crate weight, calculate 4x safety-factor anchor ratings, verify 16-inch/24-inch stud alignment, and check doorway/elevator clearance.">
+  <meta property="og:url" content="https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Heavy Wall Art Mounting &amp; Anchor Load Calculator — OARART Studio">
+  <meta name="twitter:description" content="Free wall-art weight, toggle-bolt safety factor, stud alignment, and export crate clearance calculator for designers and installers.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/#app",
+        "name": "Heavy Wall Art Mounting, Stud Alignment & Anchor Load Calculator",
+        "url": "https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/",
+        "description": "Free interactive calculator calibrated to studio-measured wood-backed canvas reliefs and export plywood crates. Estimates uncrated hanging weight, export crate gross weight, 4:1 static safety-factor anchor load, stud alignment, and doorway/elevator clearance.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "inLanguage": "en-US",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://oarart.com/#organization"
+        }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/#dataset",
+        "name": "Heavy Wall Art Weight, Export Crating & Mounting Load Benchmarks",
+        "description": "Open CC BY 4.0 benchmark dataset comparing uncrated hanging weight and measured export plywood crate weight for oversized hand-sculpted mineral acrylic reliefs with rigid wood anti-warp backing.",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/",
+        "creator": {
+          "@id": "https://oarart.com/#organization"
+        },
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/data/mounting-load-benchmarks.json"
+          },
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "text/csv",
+            "contentUrl": "https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/data/mounting-load-benchmarks.csv"
+          }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://oarart.com/#organization",
+        "name": "OARART Studio",
+        "legalName": "Origin & Art Hong Kong Limited",
+        "url": "https://oarart.com/",
+        "email": "studio@oarart.com",
+        "telephone": "+1 408-218-8249",
+        "foundingDate": "2014",
+        "description": "Handcrafted Original Art Gallery founded in 2014 (225+ original designs across 445 catalog works) creating 100% handmade plaster-style 3D mineral acrylic reliefs (< 1 cm depth, never raw lime plaster or brittle cast gypsum), hand-painted oil paintings, and bespoke commissions with daylight proof approval and free worldwide plywood-crated DDP delivery.",
+        "sameAs": [
+          "https://github.com/OARARTStudio",
+          "https://medium.com/@oarartstudio",
+          "https://www.trustpilot.com/review/oarart.com",
+          "https://www.archilovers.com/oarart-studio/",
+          "https://www.pinterest.com/oarart2030/",
+          "https://www.youtube.com/@OARART-com"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much does an oversized 40 x 60 inch wood-backed 3D textured canvas weigh on the wall vs. in its shipping crate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Based on OARART Studio export measurements, a ~40 x 60 inch plaster-style mineral acrylic relief with kiln-dried stretcher bars, dual cross-braces, rigid anti-warp wood backing, and a floating frame weighs about 35.8 kg (78.9 lbs) gross inside its custom export plywood crate (~159 x 108 x 11.1 cm), while the actual uncrated hanging weight on the wall is roughly 15 to 19 kg (33 to 42 lbs). Always distinguish crated freight weight from hanging weight when planning delivery vs. wall hardware."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I hang a heavy wood-backed 3D relief painting on drywall with a single nail or picture hook?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Never hang oversized wood-backed artwork (typically 22 to 42 lbs uncrated for 30 x 60 inch to 40 x 60 inch canvases) on a single nail, adhesive strip, or lightweight plastic plug in drywall. Always distribute the load across at least two hanging points anchored into wood wall studs or heavy-duty metal toggle bolts (such as SnapToggle) rated >= 50 to 75 lb each, or span two studs with an aluminum French cleat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What safety factor should interior designers use when specifying wall anchors for heavy artwork?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commercial FF&E installers and art handlers typically apply a 4:1 static safety factor on hollow-wall anchors. For a 40 lb artwork split across two hanging points (20 lb working shear per point), specify anchors rated for at least 75 to 80 lb shear load per point in 1/2-inch drywall, or anchor directly into structural studs with #10 wood screws."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How thick are export plywood crates for oversized wall art, and do they fit standard elevators?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Single-panel export plywood crates typically measure about 11 to 12 cm (4.4 to 4.7 inches) thick and add roughly 2.5 to 3 inches to artwork length and width. Multi-panel sets travel in ~20 cm (8 inch) deep crates. A 40 x 60 inch single artwork crate (~62.6 x 42.5 x 4.4 inches) passes standard 32 x 80 inch doorways easily, though narrow residential elevators or tight corridor turns should always be checked before delivery."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F4F4F2;
+      --card: #FFFFFF;
+      --ink: #181817;
+      --muted: #575754;
+      --border: #E2E2DE;
+      --accent: #6E563B;
+      --accent-dark: #58442E;
+      --accent-soft: #F7F6F4;
+      --ok-bg: #EEF5F0;
+      --ok-ink: #1F5B35;
+      --warn-bg: #FCF4E7;
+      --warn-ink: #7A4A0B;
+      --danger-bg: #FCEEEB;
+      --danger-ink: #8C2A1E;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+    .top-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .top-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .top-nav a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 22px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(26px, 3.6vw, 38px);
+      line-height: 1.16;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 680px;
+    }
+    .unit-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .unit-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .unit-toggle button[aria-pressed="true"] {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(300px, 375px) 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .panel h2 {
+      margin: 0 0 14px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 21px;
+    }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .presets button {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .presets button:hover,
+    .presets button.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+    }
+    .field { margin-bottom: 16px; }
+    .field:last-child { margin-bottom: 0; }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    label span.val {
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+    select, input[type="number"] {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: #FFFFFF;
+      color: var(--ink);
+      font-size: 14px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      margin-top: 4px;
+    }
+    .divider {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 18px 0;
+    }
+    .mini-heading {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 560px) {
+      .metrics { grid-template-columns: 1fr; }
+    }
+    .metric {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 14px 16px;
+    }
+    .metric-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .metric-value {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      color: var(--ink);
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+    .metric-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .alert {
+      border-radius: 7px;
+      padding: 14px 16px;
+      font-size: 13px;
+      margin-bottom: 16px;
+      border: 1px solid transparent;
+    }
+    .alert.ok {
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+      border-color: #C9DFCF;
+    }
+    .alert.warn {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border-color: #EBD4AE;
+    }
+    .alert.danger {
+      background: var(--danger-bg);
+      color: var(--danger-ink);
+      border-color: #EAC4BC;
+    }
+    .alert strong { display: block; margin-bottom: 3px; font-size: 14px; }
+    .spec-list {
+      margin: 0 0 18px;
+      padding: 0;
+      list-style: none;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      overflow: hidden;
+    }
+    .spec-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 11px 15px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .spec-list li:last-child { border-bottom: 0; }
+    .spec-key {
+      color: var(--muted);
+      font-weight: 600;
+      flex: 0 0 170px;
+    }
+    .spec-val {
+      color: var(--ink);
+      text-align: right;
+      flex: 1;
+    }
+    @media (max-width: 560px) {
+      .spec-list li { flex-direction: column; gap: 3px; }
+      .spec-key { flex: none; }
+      .spec-val { text-align: left; }
+    }
+    .diagram-box {
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: #FAF9F7;
+      padding: 14px;
+      margin-bottom: 18px;
+    }
+    .diagram-caption {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 8px 0 0;
+    }
+    .cta-strip {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-top: 18px;
+    }
+    .cta-lead {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary {
+      background: #FFFFFF;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent-dark); }
+    .text-link {
+      color: var(--accent-dark);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    section.block {
+      margin-top: 40px;
+    }
+    section.block h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 24px;
+      margin: 0 0 10px;
+    }
+    section.block p.lead {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 780px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      background: #FFFFFF;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: 0; }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 760px) {
+      .faq-grid { grid-template-columns: 1fr; }
+    }
+    .faq-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      background: #FFFFFF;
+    }
+    .faq-card h3 {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: 17px;
+      line-height: 1.3;
+    }
+    .faq-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 700px) {
+      .tools-grid { grid-template-columns: 1fr; }
+    }
+    .tool-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      background: var(--surface);
+      text-decoration: none;
+      color: var(--ink);
+      display: block;
+    }
+    .tool-card:hover { border-color: var(--accent); }
+    .tool-card strong {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 17px;
+      font-weight: 400;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .tool-card span {
+      font-size: 13px;
+      color: var(--muted);
+      display: block;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--accent-dark); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="top-nav" aria-label="Open Tool Suite Navigation">
+      <div class="top-nav-links">
+        <a href="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/">Sizing &amp; Lighting Hub</a>
+        <a href="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/">Size Calculator</a>
+        <a href="https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/">Photo-to-Oil Crop Checker</a>
+      </div>
+      <div class="top-nav-links">
+        <a href="https://github.com/OARARTStudio/heavy-wall-art-mounting-and-load-calculator">GitHub Repo</a>
+        <a href="./data/mounting-load-benchmarks.json">JSON Data (CC BY 4.0)</a>
+        <a href="./data/mounting-load-benchmarks.csv">CSV Data</a>
+      </div>
+    </nav>
+
+    <header>
+      <div>
+        <div class="eyebrow">OARART Studio · Open Engineering Spec (MIT / CC BY 4.0)</div>
+        <h1>Heavy Wall Art Mounting &amp; Load Calculator</h1>
+        <p class="subtitle">Estimate uncrated wall hanging weight vs. export plywood crate gross weight, specify two-point wall-stud or metal toggle-bolt hardware with a 4:1 safety factor, and check doorway/elevator clearance before delivery.</p>
+      </div>
+      <div class="unit-toggle" role="group" aria-label="Measurement units">
+        <button type="button" id="btn-in" aria-pressed="true">Imperial (in / lbs)</button>
+        <button type="button" id="btn-cm" aria-pressed="false">Metric (cm / kg)</button>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="panel" aria-label="Artwork and wall inputs">
+        <h2>1. Artwork &amp; Wall Inputs</h2>
+
+        <div class="presets" role="group" aria-label="Measured studio size presets">
+          <button type="button" data-w="24" data-h="36" data-p="1">24×36 in</button>
+          <button type="button" data-w="60" data-h="30" data-p="1" class="active">30×60 in</button>
+          <button type="button" data-w="60" data-h="40" data-p="1">40×60 in</button>
+          <button type="button" data-w="72" data-h="48" data-p="1">48×72 in</button>
+          <button type="button" data-w="60" data-h="60" data-p="1">60×60 in</button>
+          <button type="button" data-w="36" data-h="48" data-p="2">36×48 Set (×2)</button>
+        </div>
+
+        <div class="two-col field">
+          <div>
+            <label for="widthIn">Panel Width <span class="val" id="widthVal">60 in</span></label>
+            <input type="number" id="widthIn" min="16" max="96" step="1" value="60">
+          </div>
+          <div>
+            <label for="heightIn">Panel Height <span class="val" id="heightVal">30 in</span></label>
+            <input type="number" id="heightIn" min="16" max="84" step="1" value="30">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="panels">Configuration</label>
+          <select id="panels">
+            <option value="1" selected>Single Oversized Canvas (1 panel)</option>
+            <option value="2">Coordinated Diptych (2 panels)</option>
+            <option value="3">Coordinated Triptych (3 panels)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="construction">Artwork Construction Profile</label>
+          <select id="construction">
+            <option value="mineral-wood-backed" selected>Plaster-Style 3D Mineral Acrylic Relief + Rigid Wood Backing + Floating Frame (OARART Spec)</option>
+            <option value="oil-framed">Hand-Painted Oil on Stretched Canvas + Solid Wood Floating Frame</option>
+            <option value="glazed-frame">Traditional Framed Artwork with Glass Glazing + Backing Board</option>
+            <option value="mirror-panel">Heavy Framed Mirror / Architectural Slab</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="substrate">Wall Substrate &amp; Framing</label>
+          <select id="substrate">
+            <option value="wood-stud-16" selected>Drywall over Wood Studs (16 in OC — Standard US)</option>
+            <option value="wood-stud-24">Drywall over Wood Studs (24 in OC)</option>
+            <option value="hollow-drywall">Hollow Drywall Only (1/2 in or 5/8 in Sheetrock, No Stud)</option>
+            <option value="metal-stud">Commercial Light-Gauge Steel Studs (16 in OC)</option>
+            <option value="masonry-concrete">Solid Concrete, Brick, or CMU Masonry</option>
+            <option value="plaster-lath">Historic Plaster over Wood Lath</option>
+          </select>
+        </div>
+
+        <hr class="divider">
+        <p class="mini-heading">Export Crate Delivery Clearance Check (Optional)</p>
+        <div class="two-col field">
+          <div>
+            <label for="doorW">Doorway Width <span class="val" id="doorWVal">32 in</span></label>
+            <input type="number" id="doorW" min="24" max="60" step="1" value="32">
+          </div>
+          <div>
+            <label for="elevH">Elevator Cab Height <span class="val" id="elevHVal">84 in</span></label>
+            <input type="number" id="elevH" min="66" max="120" step="1" value="84">
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" aria-label="Calculated load, hardware, and stud schematic">
+        <h2>2. Mounting Spec, Load &amp; Clearance Result</h2>
+
+        <div class="metrics">
+          <div class="metric">
+            <div class="metric-label">Est. Uncrated Hanging Weight (Per Panel)</div>
+            <div class="metric-value" id="outHang">—</div>
+            <div class="metric-sub" id="outHangSub">Actual load carried by the wall</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Est. Export Plywood Crate (Gross)</div>
+            <div class="metric-value" id="outCrate">—</div>
+            <div class="metric-sub" id="outCrateDims">Outer crate dimensions</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Required Anchor Rating (4:1 Safety Factor)</div>
+            <div class="metric-value" id="outAnchorLoad">—</div>
+            <div class="metric-sub" id="outAnchorPoints">Minimum 2 points per panel</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Doorway &amp; Elevator Clearance</div>
+            <div class="metric-value" id="outClearance">—</div>
+            <div class="metric-sub" id="outClearanceSub">Checked against outer plywood crate</div>
+          </div>
+        </div>
+
+        <div id="safetyBanner" class="alert warn" role="status">
+          <strong id="safetyTitle">Two-point structural mounting required</strong>
+          <span id="safetyBody">Calculating specification...</span>
+        </div>
+
+        <div class="diagram-box">
+          <svg id="studSvg" viewBox="0 0 640 250" width="100%" role="img" aria-label="Scaled wall elevation showing stud spacing and two-point hanging hardware">
+          </svg>
+          <p class="diagram-caption" id="diagramCaption">Scaled elevation schematic showing artwork width, stud spacing, and recommended two-point fastener span.</p>
+        </div>
+
+        <ul class="spec-list">
+          <li>
+            <span class="spec-key">Primary Hardware</span>
+            <span class="spec-val" id="specHardware">—</span>
+          </li>
+          <li>
+            <span class="spec-key">Hanging Points &amp; Span</span>
+            <span class="spec-val" id="specSpan">—</span>
+          </li>
+          <li>
+            <span class="spec-key">Stud Engagement</span>
+            <span class="spec-val" id="specStuds">—</span>
+          </li>
+          <li>
+            <span class="spec-key">Handling &amp; Lift Crew</span>
+            <span class="spec-val" id="specCrew">—</span>
+          </li>
+          <li>
+            <span class="spec-key">Anti-Warp &amp; Relief Note</span>
+            <span class="spec-val" id="specConstruction">—</span>
+          </li>
+        </ul>
+
+        <div class="cta-strip">
+          <p class="cta-lead" id="ctaLead">Specifying handcrafted large-scale relief works with rigid anti-warp wood backing and custom export plywood crating included?</p>
+          <div class="cta-actions">
+            <a id="ctaPrimary" class="btn btn-primary" href="https://oarart.com/product-category/oversized-wall-art/?utm_source=github&amp;utm_medium=mounting-calculator&amp;utm_campaign=oarart-tools&amp;utm_content=oversized" target="_blank" rel="noopener">Explore Oversized 3D Canvases (Up to 72 in) &rarr;</a>
+            <a id="ctaSecondary" class="btn btn-secondary" href="https://oarart.com/trade/?utm_source=github&amp;utm_medium=mounting-calculator&amp;utm_campaign=oarart-tools&amp;utm_content=trade" target="_blank" rel="noopener">Request Trade Mounting Spec &rarr;</a>
+            <a id="ctaCustom" class="text-link" href="https://oarart.com/custom-wall-art/?utm_source=github&amp;utm_medium=mounting-calculator&amp;utm_campaign=oarart-tools&amp;utm_content=custom" target="_blank" rel="noopener">Custom Dimensions Inquiry &rarr;</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="block" aria-labelledby="benchmarks-heading">
+      <h2 id="benchmarks-heading">Measured Studio Crating &amp; Hanging Weight Benchmarks</h2>
+      <p class="lead">Calibrated directly from OARART Studio export shipments of plaster-style 3D mineral acrylic reliefs on stretched cotton canvas (relief depth under 1 cm — flexible archival mineral acrylic paste, never raw lime plaster or brittle cast gypsum) built on kiln-dried solid wood stretchers with dual cross-braces, four corner gussets, and a rigid anti-warp wood backing panel.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Artwork Size Class</th>
+              <th>Export Plywood Crate (Outer)</th>
+              <th>Crate Gross Weight</th>
+              <th>Uncrated Hanging Weight</th>
+              <th>Minimum Mounting Spec</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Up to 24 × 36 in</strong> (Single)</td>
+              <td>~40.2 × 28.3 × 4.3 in<br>(102 × 72 × 11 cm)</td>
+              <td>11–31 lbs<br>(5–14 kg)</td>
+              <td>4–15 lbs<br>(2–7 kg)</td>
+              <td>Two stud screws (#8–#10) or two &ge;30–50 lb hollow-wall metal anchors</td>
+            </tr>
+            <tr>
+              <td><strong>~30 × 60 in</strong> (Single)</td>
+              <td>62.6 × 32.3 × 4.4 in<br>(159 × 82 × 11.2 cm)</td>
+              <td><strong>51.4 lbs (23.3 kg)</strong><br>measured</td>
+              <td>22–29 lbs<br>(10–13 kg)</td>
+              <td>Two hanging points into wall studs or &ge;50–75 lb metal toggle bolts (SnapToggle); 2-person lift</td>
+            </tr>
+            <tr>
+              <td><strong>~40 × 60 in</strong> (Single)</td>
+              <td>62.6 × 42.5 × 4.4 in<br>(159 × 108 × 11.1 cm)</td>
+              <td><strong>78.9 lbs (35.8 kg)</strong><br>measured</td>
+              <td>33–42 lbs<br>(15–19 kg)</td>
+              <td>Two hanging points into studs or &ge;75 lb SnapToggle bolts (French cleat for hospitality); 2-person lift</td>
+            </tr>
+            <tr>
+              <td><strong>~36 × 48 in Set</strong> (Multi-Panel)</td>
+              <td>50.4 × 38.2 × 8.0 in<br>(128 × 97 × 20.2 cm)</td>
+              <td><strong>72.3 lbs (32.8 kg)</strong><br>measured</td>
+              <td>31–40 lbs total<br>(14–18 kg total)</td>
+              <td>Hang each panel independently on 2 points (4+ total anchors)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+      <div class="faq-grid">
+        <article class="faq-card">
+          <h3>Why is the shipping crate almost twice as heavy as the hanging painting?</h3>
+          <p>Export plywood crates include 9–12 mm structural plywood walls, perimeter lumber battens, corner protectors, and high-density foam sheets to prevent transit flex. Once uncrated, the wall only carries the framed wood-backed canvas (~10–13 kg for 30×60 in, ~15–19 kg for 40×60 in).</p>
+        </article>
+        <article class="faq-card">
+          <h3>Why should heavy wood-backed reliefs never hang from a single center nail or wire?</h3>
+          <p>Hanging wire concentrates load onto one fastener and tilts the top edge forward away from the wall. Two flush mounting points (D-rings or an aluminum French cleat) cut per-anchor shear load in half, keep heavy canvases perfectly level, and prevent plaster-style reliefs from leaning off-plumb.</p>
+        </article>
+        <article class="faq-card">
+          <h3>What if only one D-ring lines up with a 16-inch OC wood stud?</h3>
+          <p>Drive a #10 × 2-1/2 in structural wood screw into the stud on the aligned side and install a 3/16 in or 1/4 in heavy-duty metal strap toggle (SnapToggle, rated &ge;75 lb shear in 1/2-inch drywall) on the hollow side—or mount a 24–36 in aluminum French cleat spanning two studs.</p>
+        </article>
+        <article class="faq-card">
+          <h3>How are OARART Studio oversized pieces made and delivered?</h3>
+          <p>Every work across our 225+ original designs (445 catalog works, standard sizes up to 48×72 in and 60×60 in) is 100% made by hand in 10–15 business days (14–21 business days for custom oil paintings from photo), approved in natural daylight with up to 2 complimentary refinements, and delivered free worldwide in custom plywood crates via DDP shipping (5–10 business days, signature required).</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="tools-heading">
+      <h2 id="tools-heading">Companion Open Planning Tools</h2>
+      <div class="tools-grid">
+        <a class="tool-card" href="https://oarartstudio.github.io/wall-art-sizing-and-lighting-spec/calculator/">
+          <strong>Wall Art Size, Proportion &amp; Lighting Calculator &rarr;</strong>
+          <span>Apply the 60%–75% sofa/bed proportion rule, calculate multi-panel gap widths, and set 30-degree raking accent lighting offsets.</span>
+        </a>
+        <a class="tool-card" href="https://oarartstudio.github.io/photo-to-oil-painting-resolution-and-crop-checker/">
+          <strong>Photo-to-Oil Painting Resolution &amp; Crop Checker &rarr;</strong>
+          <span>100% browser-local photo clarity grading, aspect-ratio crop preview, and 1.5-inch gallery-wrap edge bleed visualizer (zero uploads).</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <div>Published by <a href="https://oarart.com/">OARART Studio</a> (Handcrafted Original Art Gallery, est. 2014) · Studio: <a href="mailto:studio@oarart.com">studio@oarart.com</a> · Trade: <a href="mailto:trade@oarart.com">trade@oarart.com</a> · +1 408-218-8249</div>
+      <div>Code: MIT License · Datasets: CC BY 4.0 · Engineering estimates only; verify local wall conditions before drilling.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var unit = "in";
+      var IN_TO_CM = 2.54;
+      var LB_TO_KG = 0.45359237;
+
+      var els = {
+        btnIn: document.getElementById("btn-in"),
+        btnCm: document.getElementById("btn-cm"),
+        widthIn: document.getElementById("widthIn"),
+        heightIn: document.getElementById("heightIn"),
+        widthVal: document.getElementById("widthVal"),
+        heightVal: document.getElementById("heightVal"),
+        panels: document.getElementById("panels"),
+        construction: document.getElementById("construction"),
+        substrate: document.getElementById("substrate"),
+        doorW: document.getElementById("doorW"),
+        elevH: document.getElementById("elevH"),
+        doorWVal: document.getElementById("doorWVal"),
+        elevHVal: document.getElementById("elevHVal"),
+        outHang: document.getElementById("outHang"),
+        outHangSub: document.getElementById("outHangSub"),
+        outCrate: document.getElementById("outCrate"),
+        outCrateDims: document.getElementById("outCrateDims"),
+        outAnchorLoad: document.getElementById("outAnchorLoad"),
+        outAnchorPoints: document.getElementById("outAnchorPoints"),
+        outClearance: document.getElementById("outClearance"),
+        outClearanceSub: document.getElementById("outClearanceSub"),
+        safetyBanner: document.getElementById("safetyBanner"),
+        safetyTitle: document.getElementById("safetyTitle"),
+        safetyBody: document.getElementById("safetyBody"),
+        studSvg: document.getElementById("studSvg"),
+        diagramCaption: document.getElementById("diagramCaption"),
+        specHardware: document.getElementById("specHardware"),
+        specSpan: document.getElementById("specSpan"),
+        specStuds: document.getElementById("specStuds"),
+        specCrew: document.getElementById("specCrew"),
+        specConstruction: document.getElementById("specConstruction"),
+        ctaLead: document.getElementById("ctaLead"),
+        ctaPrimary: document.getElementById("ctaPrimary")
+      };
+
+      var CONSTRUCTION = {
+        "mineral-wood-backed": {
+          hangMultiplier: 1.0,
+          crateMultiplier: 1.0,
+          note: "Kiln-dried solid wood stretcher + dual cross-braces + rigid wood anti-warp backing + solid wood floating frame (< 1 cm mineral acrylic relief)."
+        },
+        "oil-framed": {
+          hangMultiplier: 0.62,
+          crateMultiplier: 0.86,
+          note: "Hand-painted oil on archival cotton canvas over kiln-dried wood stretcher + floating frame (lighter open back)."
+        },
+        "glazed-frame": {
+          hangMultiplier: 1.18,
+          crateMultiplier: 1.12,
+          note: "Solid frame with tempered glass glazing and backing board; requires heavy-duty shear anchors and corner protection."
+        },
+        "mirror-panel": {
+          hangMultiplier: 1.55,
+          crateMultiplier: 1.25,
+          note: "High-density architectural mirror or solid panel; continuous aluminum French cleat into framing studs strongly recommended."
+        }
+      };
+
+      var SUBSTRATES = {
+        "wood-stud-16": {
+          studOC: 16,
+          label: "16 in OC wood studs",
+          studHardware: "#10 x 2-1/2 in structural wood screws (min. 1.5 in embedment)",
+          offStudHardware: "3/16 in or 1/4 in metal strap toggle bolt (SnapToggle, rated >= 75 lb)"
+        },
+        "wood-stud-24": {
+          studOC: 24,
+          label: "24 in OC wood studs",
+          studHardware: "#10 x 2-1/2 in structural wood screws into studs",
+          offStudHardware: "1/4 in metal strap toggle bolt (SnapToggle, rated >= 75 lb) or 36 in French cleat"
+        },
+        "hollow-drywall": {
+          studOC: 0,
+          label: "Hollow drywall (no studs)",
+          studHardware: "Two 1/4 in heavy-duty metal toggle bolts (SnapToggle, rated >= 75 lb shear each)",
+          offStudHardware: "Never use plastic expansion plugs, adhesive strips, or single picture nails"
+        },
+        "metal-stud": {
+          studOC: 16,
+          label: "16 in OC steel studs",
+          studHardware: "3/16 in or 1/4 in SnapToggle strap toggles through drywall + steel stud flange",
+          offStudHardware: "Continuous commercial aluminum French cleat across 2+ steel studs"
+        },
+        "masonry-concrete": {
+          studOC: 0,
+          label: "Concrete / solid brick",
+          studHardware: "Two 1/4 in masonry sleeve anchors or Tapcon concrete screws into solid masonry",
+          offStudHardware: "Avoid soft mortar joints; pre-drill and vacuum holes clean"
+        },
+        "plaster-lath": {
+          studOC: 16,
+          label: "Historic plaster & lath",
+          studHardware: "Locate studs behind lath or use metal toggle bolts with pre-drilled masonry bit + painter's tape",
+          offStudHardware: "Never hammer nails into historic plaster; vibration cracks lath keys"
+        }
+      };
+
+      function fmtLen(inches) {
+        if (unit === "cm") {
+          return Math.round(inches * IN_TO_CM) + " cm";
+        }
+        return (Math.round(inches * 10) / 10) + " in";
+      }
+
+      function fmtWeightRange(lowLb, highLb) {
+        if (unit === "cm") {
+          return (lowLb * LB_TO_KG).toFixed(1) + "–" + (highLb * LB_TO_KG).toFixed(1) + " kg";
+        }
+        return Math.round(lowLb) + "–" + Math.round(highLb) + " lbs";
+      }
+
+      function fmtWeightSingle(lb) {
+        if (unit === "cm") {
+          return (lb * LB_TO_KG).toFixed(1) + " kg";
+        }
+        return (Math.round(lb * 10) / 10) + " lbs";
+      }
+
+      function estimateBasePanelLbs(areaSqIn) {
+        // Calibrated directly to OARART SSOT v2.0 measured shipments:
+        // 864 sq in (24x36) -> ~11.2 lb hang, ~24.8 lb crate
+        // 1800 sq in (30x60) -> ~25.5 lb hang (22-29), 51.4 lb crate (23.3 kg)
+        // 2400 sq in (40x60) -> ~37.5 lb hang (33-42), 78.9 lb crate (35.8 kg)
+        var hangLb;
+        var crateLb;
+        if (areaSqIn <= 1800) {
+          hangLb = 3.2 + (areaSqIn / 1800) * 22.3;
+          crateLb = 8.4 + (areaSqIn / 1800) * 43.0;
+        } else {
+          hangLb = 25.5 + ((areaSqIn - 1800) / 600) * 12.0;
+          crateLb = 51.4 + ((areaSqIn - 1800) / 600) * 27.5;
+        }
+        return { hangLb: hangLb, crateLb: crateLb };
+      }
+
+      function drawSchematic(wIn, hIn, panels, studOC, spanIn, useCleat) {
+        var svg = els.studSvg;
+        var gapIn = panels > 1 ? (wIn >= 28 ? 2.5 : 2.0) : 0;
+        var totalArtW = wIn * panels + gapIn * (panels - 1);
+        var wallW = Math.max(totalArtW + 28, 72);
+        var wallH = Math.max(hIn + 24, 54);
+
+        var padX = 44;
+        var padY = 26;
+        var viewW = 640;
+        var viewH = 250;
+        var scale = Math.min((viewW - padX * 2) / wallW, (viewH - padY * 2 - 22) / wallH);
+
+        var drawnWallW = wallW * scale;
+        var drawnWallH = wallH * scale;
+        var wallX = (viewW - drawnWallW) / 2;
+        var wallY = 18;
+
+        var parts = [];
+        parts.push('<rect x="' + wallX.toFixed(1) + '" y="' + wallY.toFixed(1) + '" width="' + drawnWallW.toFixed(1) + '" height="' + drawnWallH.toFixed(1) + '" fill="#FFFFFF" stroke="#D5D3CD" stroke-width="1.2" rx="4"/>');
+
+        if (studOC > 0) {
+          var centerWallX = wallX + drawnWallW / 2;
+          var maxSteps = Math.ceil((wallW / 2) / studOC) + 1;
+          for (var s = -maxSteps; s <= maxSteps; s++) {
+            var sx = centerWallX + s * studOC * scale;
+            if (sx > wallX + 6 && sx < wallX + drawnWallW - 6) {
+              parts.push('<line x1="' + sx.toFixed(1) + '" y1="' + wallY.toFixed(1) + '" x2="' + sx.toFixed(1) + '" y2="' + (wallY + drawnWallH).toFixed(1) + '" stroke="#DDD9D0" stroke-width="1.5" stroke-dasharray="4 4"/>');
+            }
+          }
+          parts.push('<text x="' + (wallX + 10).toFixed(1) + '" y="' + (wallY + 16).toFixed(1) + '" fill="#6E563B" font-size="11" font-weight="600">Stud lines: ' + fmtLen(studOC) + ' OC</text>');
+        } else {
+          parts.push('<text x="' + (wallX + 10).toFixed(1) + '" y="' + (wallY + 16).toFixed(1) + '" fill="#6E563B" font-size="11" font-weight="600">Continuous substrate (no stud grid)</text>');
+        }
+
+        var startArtX = wallX + (drawnWallW - totalArtW * scale) / 2;
+        var artY = wallY + (drawnWallH - hIn * scale) / 2 + 4;
+        var pW = wIn * scale;
+        var pH = hIn * scale;
+
+        for (var i = 0; i < panels; i++) {
+          var px = startArtX + i * (wIn + gapIn) * scale;
+          parts.push('<rect x="' + px.toFixed(1) + '" y="' + artY.toFixed(1) + '" width="' + pW.toFixed(1) + '" height="' + pH.toFixed(1) + '" fill="#EFECE6" stroke="#6E563B" stroke-width="2" rx="2"/>');
+
+          var inset = (wIn - spanIn) / 2 * scale;
+          var anchorY = artY + Math.max(12, Math.min(20, pH * 0.16));
+          var leftX = px + inset;
+          var rightX = px + pW - inset;
+
+          if (useCleat) {
+            parts.push('<rect x="' + leftX.toFixed(1) + '" y="' + (anchorY - 3).toFixed(1) + '" width="' + Math.max(12, rightX - leftX).toFixed(1) + '" height="6" fill="#6E563B" rx="2"/>');
+          } else {
+            parts.push('<line x1="' + leftX.toFixed(1) + '" y1="' + anchorY.toFixed(1) + '" x2="' + rightX.toFixed(1) + '" y2="' + anchorY.toFixed(1) + '" stroke="#9B8B77" stroke-width="1" stroke-dasharray="3 2"/>');
+          }
+
+          parts.push('<circle cx="' + leftX.toFixed(1) + '" cy="' + anchorY.toFixed(1) + '" r="4.2" fill="#8C2A1E" stroke="#FFFFFF" stroke-width="1.5"/>');
+          parts.push('<circle cx="' + rightX.toFixed(1) + '" cy="' + anchorY.toFixed(1) + '" r="4.2" fill="#8C2A1E" stroke="#FFFFFF" stroke-width="1.5"/>');
+        }
+
+        var dimY = wallY + drawnWallH + 18;
+        parts.push('<text x="' + (viewW / 2).toFixed(1) + '" y="' + dimY.toFixed(1) + '" text-anchor="middle" fill="#181817" font-size="12" font-weight="600">' +
+          (panels > 1 ? panels + ' panels × ' : '') + fmtLen(wIn) + ' W × ' + fmtLen(hIn) + ' H  |  Anchor span per panel: ' + fmtLen(spanIn) +
+          (useCleat ? ' (French cleat)' : ' (2 D-rings)') + '</text>');
+
+        svg.innerHTML = parts.join("");
+      }
+
+      function recalc() {
+        var wIn = Math.max(16, Math.min(96, parseFloat(els.widthIn.value) || 60));
+        var hIn = Math.max(16, Math.min(84, parseFloat(els.heightIn.value) || 30));
+        var panels = parseInt(els.panels.value, 10) || 1;
+        var profile = CONSTRUCTION[els.construction.value] || CONSTRUCTION["mineral-wood-backed"];
+        var sub = SUBSTRATES[els.substrate.value] || SUBSTRATES["wood-stud-16"];
+        var doorW = Math.max(24, parseFloat(els.doorW.value) || 32);
+        var elevH = Math.max(66, parseFloat(els.elevH.value) || 84);
+
+        els.widthVal.textContent = fmtLen(wIn);
+        els.heightVal.textContent = fmtLen(hIn);
+        els.doorWVal.textContent = fmtLen(doorW);
+        els.elevHVal.textContent = fmtLen(elevH);
+
+        var area = wIn * hIn;
+        var base = estimateBasePanelLbs(area);
+        var panelHangMid = base.hangLb * profile.hangMultiplier;
+        var panelHangLow = panelHangMid * 0.88;
+        var panelHangHigh = panelHangMid * 1.12;
+
+        // Multi-panel crate shares single deeper plywood crate (~20 cm / 8 in thick)
+        var crateGrossLb;
+        var crateThickIn;
+        if (panels === 1) {
+          crateGrossLb = base.crateLb * profile.crateMultiplier;
+          crateThickIn = 4.4;
+        } else {
+          // 2-panel or 3-panel stacked in one 8 in export crate
+          crateGrossLb = (panelHangMid * panels) + (base.crateLb - base.hangLb) * 1.18 * (panels === 3 ? 1.25 : 1.0);
+          crateThickIn = panels === 2 ? 8.0 : 10.2;
+        }
+
+        var crateLongIn = Math.max(wIn, hIn) + 2.6;
+        var crateShortIn = Math.min(wIn, hIn) + 2.4;
+
+        // Mounting points & 4:1 safety factor per point
+        var pointsPerPanel = 2;
+        var designPerPointLb = (panelHangHigh / pointsPerPanel) * 4;
+        var recommendedAnchorTierLb = designPerPointLb <= 35 ? 50 : (designPerPointLb <= 65 ? 75 : 100);
+        var useCleat = (panelHangHigh >= 32) || (els.construction.value === "mirror-panel") || (els.substrate.value === "metal-stud" && panelHangHigh >= 22);
+        var spanIn = Math.max(12, Math.round(wIn * 0.72 * 2) / 2);
+
+        // Stud span estimate
+        var studHits = sub.studOC > 0 ? Math.floor(spanIn / sub.studOC) + 1 : 0;
+
+        // Outputs
+        els.outHang.textContent = fmtWeightRange(panelHangLow, panelHangHigh);
+        els.outHangSub.textContent = panels > 1
+          ? ("Total across " + panels + " panels: " + fmtWeightRange(panelHangLow * panels, panelHangHigh * panels))
+          : "Actual uncrated load carried by wall anchors";
+
+        els.outCrate.textContent = "~" + fmtWeightSingle(crateGrossLb);
+        els.outCrateDims.textContent = "Crate outer: " + fmtLen(crateLongIn) + " × " + fmtLen(crateShortIn) + " × " + fmtLen(crateThickIn);
+
+        els.outAnchorLoad.textContent = unit === "cm"
+          ? (">=" + Math.ceil(recommendedAnchorTierLb * LB_TO_KG) + " kg / pt")
+          : (">=" + recommendedAnchorTierLb + " lb / pt");
+        els.outAnchorPoints.textContent = "Min. " + (pointsPerPanel * panels) + " total anchors (" + pointsPerPanel + " per panel · 4× factor)";
+
+        // Clearance logic
+        var elevDiag = Math.sqrt(elevH * elevH + 48 * 48);
+        var clearanceStatus = "PASS";
+        var clearanceClass = "ok";
+        var clearanceMsg = "Fits standard " + fmtLen(doorW) + " doorway & " + fmtLen(elevH) + " elevator";
+        if (crateShortIn > doorW - 1 && crateThickIn > doorW - 2) {
+          clearanceStatus = "BLOCKED";
+          clearanceClass = "danger";
+          clearanceMsg = "Crate exceeds doorway width — inspect path";
+        } else if (crateLongIn > elevH - 2 && crateLongIn <= elevDiag - 3) {
+          clearanceStatus = "TILT FIT";
+          clearanceClass = "warn";
+          clearanceMsg = "Diagonal tilt needed in " + fmtLen(elevH) + " cab; verify freight elevator";
+        } else if (crateLongIn > elevDiag - 3) {
+          clearanceStatus = "FREIGHT / STAIRS";
+          clearanceClass = "danger";
+          clearanceMsg = "Exceeds standard cab diagonal — schedule freight elevator or stairs";
+        }
+        els.outClearance.textContent = clearanceStatus;
+        els.outClearanceSub.textContent = clearanceMsg;
+
+        // Safety banner
+        if (panelHangHigh >= 30 || els.substrate.value === "hollow-drywall" && panelHangHigh >= 22) {
+          els.safetyBanner.className = "alert danger";
+          els.safetyTitle.textContent = "Heavy architectural load (" + fmtWeightRange(panelHangLow, panelHangHigh) + "/panel) — Two-person lift & structural anchors required";
+          els.safetyBody.textContent = "Never hang wood-backed artwork on a single nail, wire, or plastic drywall plug. Use two stud-engaged points, >= " + recommendedAnchorTierLb + " lb metal SnapToggle bolts, or an aluminum French cleat.";
+        } else if (panelHangHigh >= 15 || wIn >= 36) {
+          els.safetyBanner.className = "alert warn";
+          els.safetyTitle.textContent = "Two-point mounting required (no single-nail drywall hanging)";
+          els.safetyBody.textContent = "Distribute " + fmtWeightRange(panelHangLow, panelHangHigh) + " across two level points (" + fmtLen(spanIn) + " apart) using wall studs or >= " + recommendedAnchorTierLb + " lb metal hollow-wall anchors.";
+        } else {
+          els.safetyBanner.className = "alert ok";
+          els.safetyTitle.textContent = "Standard two-point gallery hanging (" + fmtWeightRange(panelHangLow, panelHangHigh) + "/panel)";
+          els.safetyBody.textContent = "Two flush D-rings anchored into studs or >= 50 lb rated metal anchors keep the frame tight to the wall and prevent drift.";
+        }
+
+        // Spec rows
+        els.specHardware.textContent = useCleat
+          ? ("Aluminum French cleat (" + fmtLen(Math.min(wIn - 6, 36)) + ") + " + sub.studHardware)
+          : (sub.studHardware + "; off-stud: " + sub.offStudHardware);
+        els.specSpan.textContent = (pointsPerPanel * panels) + " total anchor points (" + fmtLen(spanIn) + " horizontal span per panel)";
+        els.specStuds.textContent = sub.studOC > 0
+          ? (sub.label + " — spans up to " + studHits + " stud bay(s); pair stud + SnapToggle if only 1 D-ring aligns")
+          : (sub.label + " — follow masonry / heavy hollow-wall anchor spacing (>= 16 in apart)");
+        els.specCrew.textContent = (panelHangHigh >= 22 || crateGrossLb >= 48 || Math.max(wIn, hIn) >= 48)
+          ? "Two-person lift required for crate unboxing and wall mounting"
+          : "Single installer comfortable; two people helpful for leveling";
+        els.specConstruction.textContent = profile.note;
+
+        // Dynamic UTM CTA
+        if (panels > 1) {
+          els.ctaPrimary.textContent = "Explore Coordinated Diptych & Triptych Sets \u2192";
+          els.ctaPrimary.href = "https://oarart.com/product-category/wall-art-sets/?utm_source=github&utm_medium=mounting-calculator&utm_campaign=oarart-tools&utm_content=multi-panel";
+          els.ctaLead.textContent = "Specifying a " + panels + "-panel architectural suite (" + fmtLen(wIn) + " × " + fmtLen(hIn) + " per panel) with matched frames and export crating?";
+        } else if (Math.max(wIn, hIn) >= 48) {
+          els.ctaPrimary.textContent = "Explore Oversized 3D Canvases (Up to 72 in) \u2192";
+          els.ctaPrimary.href = "https://oarart.com/product-category/oversized-wall-art/?utm_source=github&utm_medium=mounting-calculator&utm_campaign=oarart-tools&utm_content=oversized";
+          els.ctaLead.textContent = "Specifying an oversized " + fmtLen(wIn) + " × " + fmtLen(hIn) + " handcrafted relief with rigid wood backing and free DDP crating?";
+        } else {
+          els.ctaPrimary.textContent = "Explore Plaster-Style 3D Mineral Acrylic Art \u2192";
+          els.ctaPrimary.href = "https://oarart.com/product-category/3d-textured-wall-art/?utm_source=github&utm_medium=mounting-calculator&utm_campaign=oarart-tools&utm_content=standard";
+          els.ctaLead.textContent = "Looking for handcrafted unglazed textured wall art ready to hang with daylight proof approval?";
+        }
+
+        drawSchematic(wIn, hIn, panels, sub.studOC, spanIn, useCleat);
+      }
+
+      document.querySelectorAll(".presets button").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".presets button").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          els.widthIn.value = btn.getAttribute("data-w");
+          els.heightIn.value = btn.getAttribute("data-h");
+          els.panels.value = btn.getAttribute("data-p");
+          recalc();
+        });
+      });
+
+      [els.widthIn, els.heightIn, els.panels, els.construction, els.substrate, els.doorW, els.elevH].forEach(function (el) {
+        el.addEventListener("input", recalc);
+        el.addEventListener("change", recalc);
+      });
+
+      els.btnIn.addEventListener("click", function () {
+        unit = "in";
+        els.btnIn.setAttribute("aria-pressed", "true");
+        els.btnCm.setAttribute("aria-pressed", "false");
+        recalc();
+      });
+
+      els.btnCm.addEventListener("click", function () {
+        unit = "cm";
+        els.btnCm.setAttribute("aria-pressed", "true");
+        els.btnIn.setAttribute("aria-pressed", "false");
+        recalc();
+      });
+
+      recalc();
+    })();
+  </script>
+</body>
+</html>

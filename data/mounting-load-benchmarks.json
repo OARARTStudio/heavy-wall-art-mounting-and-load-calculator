@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_name": "Heavy Wall Art Weight, Export Crating & Mounting Load Benchmarks",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "updated_at": "2026-12-09",
+  "publisher": {
+    "name": "OARART Studio",
+    "legal_name": "Origin & Art Hong Kong Limited",
+    "url": "https://oarart.com/",
+    "email": "studio@oarart.com",
+    "trade_email": "trade@oarart.com",
+    "editorial_email": "partners@oarart.com"
+  },
+  "notes": [
+    "All weights distinguish uncrated wall hanging weight from export plywood crate gross shipping weight.",
+    "Measured benchmarks reflect kiln-dried solid wood stretchers with dual horizontal cross-braces, four diagonal corner gussets, rigid anti-warp wood backing panel, solid wood floating frame, and flexible mineral-rich acrylic relief paste (< 1 cm depth, never raw lime plaster or cast gypsum).",
+    "Static working load recommendations apply a 4:1 safety factor; verify local building codes and actual stud/substrate integrity before installation."
+  ],
+  "measured_export_benchmarks": [
+    {
+      "id": "small-medium-single",
+      "label": "Small to Medium Single Canvas (up to 24 x 36 in)",
+      "artwork_dimensions_in": "24 x 36",
+      "artwork_dimensions_cm": "61 x 91",
+      "panels": 1,
+      "crate_outer_cm": "approx. 102 x 72 x 11",
+      "crate_outer_in": "approx. 40.2 x 28.3 x 4.3",
+      "crated_gross_kg_range": [5.0, 14.0],
+      "crated_gross_lbs_range": [11.0, 30.9],
+      "uncrated_hanging_kg_range": [2.0, 7.0],
+      "uncrated_hanging_lbs_range": [4.4, 15.4],
+      "minimum_hanging_points": 2,
+      "recommended_hardware": "Two wall-stud wood screws (#8-#10) or two >= 30-50 lb rated hollow-wall metal anchors (never rely on a single picture nail for wood-backed frames).",
+      "team_lift_recommended": false
+    },
+    {
+      "id": "oversized-30x60",
+      "label": "Oversized Wood-Backed Relief (~30 x 60 in)",
+      "artwork_dimensions_in": "30 x 60",
+      "artwork_dimensions_cm": "76 x 152",
+      "panels": 1,
+      "crate_outer_cm": "159 x 82 x 11.2",
+      "crate_outer_in": "62.6 x 32.3 x 4.4",
+      "crated_gross_kg_measured": 23.3,
+      "crated_gross_lbs_measured": 51.4,
+      "uncrated_hanging_kg_range": [10.0, 13.0],
+      "uncrated_hanging_lbs_range": [22.0, 28.7],
+      "minimum_hanging_points": 2,
+      "recommended_hardware": "Two hanging points anchored into wood wall studs or heavy-duty metal toggle bolts rated >= 50-75 lb each (SnapToggle / Toggler).",
+      "team_lift_recommended": true
+    },
+    {
+      "id": "oversized-40x60",
+      "label": "Large Architectural Wood-Backed Relief (~40 x 60 in)",
+      "artwork_dimensions_in": "40 x 60",
+      "artwork_dimensions_cm": "102 x 152",
+      "panels": 1,
+      "crate_outer_cm": "159 x 108 x 11.1",
+      "crate_outer_in": "62.6 x 42.5 x 4.4",
+      "crated_gross_kg_measured": 35.8,
+      "crated_gross_lbs_measured": 78.9,
+      "uncrated_hanging_kg_range": [15.0, 19.0],
+      "uncrated_hanging_lbs_range": [33.1, 41.9],
+      "minimum_hanging_points": 2,
+      "recommended_hardware": "Two hanging points into wood studs or >= 75 lb rated metal toggle bolts (SnapToggle); aluminum French cleat recommended for commercial/hospitality walls. Two-person lift required.",
+      "team_lift_recommended": true
+    },
+    {
+      "id": "multipanel-36x48-set",
+      "label": "Coordinated Multi-Panel Set (~36 x 48 in Crate Class)",
+      "artwork_dimensions_in": "36 x 48 (set class)",
+      "artwork_dimensions_cm": "91 x 122 (set class)",
+      "panels": 2,
+      "crate_outer_cm": "128 x 97 x 20.2",
+      "crate_outer_in": "50.4 x 38.2 x 8.0",
+      "crated_gross_kg_measured": 32.8,
+      "crated_gross_lbs_measured": 72.3,
+      "uncrated_hanging_kg_range": [14.0, 18.0],
+      "uncrated_hanging_lbs_range": [30.9, 39.7],
+      "minimum_hanging_points": 4,
+      "recommended_hardware": "Mount each panel independently on two hanging points (4+ total anchors) using wall studs or >= 50-75 lb rated metal toggle bolts.",
+      "team_lift_recommended": true
+    }
+  ],
+  "wall_substrates": [
+    {
+      "id": "wood-stud-16",
+      "name": "Drywall over Wood Studs (16 in OC)",
+      "stud_spacing_in": 16,
+      "recommended_anchor": "#10 x 2-1/2 in structural wood screw (min. 1.5 in stud penetration) or aluminum French cleat spanning 2+ studs",
+      "conservative_working_load_lbs_per_point": 80,
+      "notes": "Standard US residential framing. Hit at least one stud directly and pair with a >= 75 lb SnapToggle if the second D-ring falls between studs, or bridge two studs with a French cleat."
+    },
+    {
+      "id": "wood-stud-24",
+      "name": "Drywall over Wood Studs (24 in OC)",
+      "stud_spacing_in": 24,
+      "recommended_anchor": "#10 x 2-1/2 in structural wood screw into stud + >= 75 lb SnapToggle off-stud, or full-span French cleat",
+      "conservative_working_load_lbs_per_point": 80,
+      "notes": "Common in newer interior partition walls and ceilings. A 24 in or 36 in aluminum French cleat guarantees two-stud engagement for wide panels."
+    },
+    {
+      "id": "hollow-drywall",
+      "name": "Hollow Drywall Only (1/2 in or 5/8 in Sheetrock, No Stud)",
+      "stud_spacing_in": 0,
+      "recommended_anchor": "3/16 in or 1/4 in heavy-duty metal toggle bolts (SnapToggle / Toggler) rated >= 75 lb static shear in 1/2 in drywall",
+      "conservative_working_load_lbs_per_point": 50,
+      "notes": "Never use plastic expansion plugs, adhesive strips, or single picture nails for wood-backed reliefs over 15 lbs. Distribute across 2+ toggle bolts spaced >= 16 in apart."
+    },
+    {
+      "id": "metal-stud",
+      "name": "Commercial Light-Gauge Steel Studs (20-25 ga)",
+      "stud_spacing_in": 16,
+      "recommended_anchor": "3/16 in or 1/4 in SnapToggle metal strap toggle anchored through drywall and steel stud flange, or continuous commercial French cleat",
+      "conservative_working_load_lbs_per_point": 60,
+      "notes": "Standard for hotels, corporate offices, and high-rise apartments. Avoid drywall screws alone in thin 25-gauge studs."
+    },
+    {
+      "id": "masonry-concrete",
+      "name": "Concrete, Solid Brick, or CMU Block",
+      "stud_spacing_in": 0,
+      "recommended_anchor": "1/4 in masonry sleeve anchor, Tapcon concrete screw, or nylon-plug lag bolt drilled into solid masonry (avoid soft mortar joints)",
+      "conservative_working_load_lbs_per_point": 100,
+      "notes": "Drill with hammer drill and vacuum dust out of holes before setting anchors."
+    },
+    {
+      "id": "plaster-lath",
+      "name": "Historic Plaster over Wood Lath",
+      "stud_spacing_in": 16,
+      "recommended_anchor": "Locate framing studs behind lath or use spring/strap metal toggle bolts with pre-drilled masonry bit + painter's tape to prevent plaster spalling",
+      "conservative_working_load_lbs_per_point": 45,
+      "notes": "Never hammer nails directly into old lime plaster walls; vibration loosens plaster keys."
+    }
+  ]
+}
