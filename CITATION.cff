@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Heavy Wall Art Mounting & Anchor Load Calculator (Open Engineering Spec & Crated Weight Benchmarks)"
+message: "If you reference this wall-mounting load calculator, crated export benchmark dataset, or drywall anchor specification in a LibGuide, trade manual, or architecture course, please cite it using this metadata."
+type: software
+authors:
+  - name: "OARART Studio"
+    website: "https://oarart.com/"
+    city: "Shenzhen"
+    country: "CN"
+repository-code: "https://github.com/OARARTStudio/heavy-wall-art-mounting-and-load-calculator"
+url: "https://oarartstudio.github.io/heavy-wall-art-mounting-and-load-calculator/"
+abstract: "Open-licensed (CC BY 4.0) wall-mounting engineering calculator and measured export-crating benchmark dataset distinguishing gross plywood-crated shipping weights from uncrated hanging loads, with 4x static safety factors, 16-inch/24-inch wall stud span visuals, and rated drywall metal toggle anchor guidance."
+keywords:
+  - "wall art mounting"
+  - "anchor load calculator"
+  - "interior architecture"
+  - "export crating"
+  - "hospitality FF&E"
+  - "open dataset"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-09"
